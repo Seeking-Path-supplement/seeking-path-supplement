@@ -1,0 +1,356 @@
+{
+ "n_traced": 502,
+ "bands": [
+  {
+   "lat": 39.26971812391011,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 2.05,
+   "widest_km": 1.2,
+   "row0": 0,
+   "row1": 100
+  },
+  {
+   "lat": 39.225047807001886,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 2.4,
+   "widest_km": 1.45,
+   "row0": 100,
+   "row1": 200
+  },
+  {
+   "lat": 39.18037665959227,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 1.2,
+   "widest_km": 0.65,
+   "row0": 200,
+   "row1": 300
+  },
+  {
+   "lat": 39.13570468316818,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.0,
+   "widest_km": 2.3,
+   "row0": 300,
+   "row1": 400
+  },
+  {
+   "lat": 39.091031879212785,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 5.25,
+   "widest_km": 3.4,
+   "row0": 400,
+   "row1": 500
+  },
+  {
+   "lat": 39.046358249205475,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.3,
+   "widest_km": 2.6,
+   "row0": 500,
+   "row1": 600
+  },
+  {
+   "lat": 39.00168379462188,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.75,
+   "widest_km": 2.7,
+   "row0": 600,
+   "row1": 700
+  },
+  {
+   "lat": 38.9570085169339,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 12.05,
+   "widest_km": 9.65,
+   "row0": 700,
+   "row1": 800
+  },
+  {
+   "lat": 38.91233241760974,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 16.9,
+   "widest_km": 9.75,
+   "row0": 800,
+   "row1": 900
+  },
+  {
+   "lat": 38.86765549811391,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 6.0,
+   "widest_km": 5.25,
+   "row0": 900,
+   "row1": 1000
+  },
+  {
+   "lat": 38.82297775990721,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 6.25,
+   "widest_km": 4.55,
+   "row0": 1000,
+   "row1": 1100
+  },
+  {
+   "lat": 38.77829920444684,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 4.75,
+   "widest_km": 2.6,
+   "row0": 1100,
+   "row1": 1200
+  },
+  {
+   "lat": 38.73361983318633,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.15,
+   "widest_km": 1.6,
+   "row0": 1200,
+   "row1": 1300
+  },
+  {
+   "lat": 38.688939647575644,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.2,
+   "widest_km": 2.2,
+   "row0": 1300,
+   "row1": 1400
+  },
+  {
+   "lat": 38.6442586490611,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.95,
+   "widest_km": 2.8,
+   "row0": 1400,
+   "row1": 1500
+  },
+  {
+   "lat": 38.59957683908547,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.4,
+   "widest_km": 3.0,
+   "row0": 1500,
+   "row1": 1600
+  },
+  {
+   "lat": 38.55489421908796,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 6.0,
+   "widest_km": 5.65,
+   "row0": 1600,
+   "row1": 1700
+  },
+  {
+   "lat": 38.51021079050424,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 2.75,
+   "widest_km": 1.75,
+   "row0": 1700,
+   "row1": 1800
+  },
+  {
+   "lat": 38.46552655476647,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.3,
+   "widest_km": 2.85,
+   "row0": 1800,
+   "row1": 1900
+  },
+  {
+   "lat": 38.4208415133033,
+   "corridors": 292,
+   "concentration": 292.0,
+   "front_km": 4.75,
+   "widest_km": 2.9,
+   "row0": 1900,
+   "row1": 2000
+  },
+  {
+   "lat": 38.376155667539926,
+   "corridors": 271,
+   "concentration": 271.0,
+   "front_km": 4.4,
+   "widest_km": 2.85,
+   "row0": 2000,
+   "row1": 2100
+  },
+  {
+   "lat": 38.331469018898034,
+   "corridors": 271,
+   "concentration": 271.0,
+   "front_km": 15.8,
+   "widest_km": 9.25,
+   "row0": 2100,
+   "row1": 2200
+  },
+  {
+   "lat": 38.28678156879592,
+   "corridors": 230,
+   "concentration": 177.0,
+   "front_km": 26.35,
+   "widest_km": 6.85,
+   "row0": 2200,
+   "row1": 2300
+  },
+  {
+   "lat": 38.24209331864842,
+   "corridors": 177,
+   "concentration": 172.0,
+   "front_km": 39.05,
+   "widest_km": 14.25,
+   "row0": 2300,
+   "row1": 2400
+  },
+  {
+   "lat": 38.19740426986698,
+   "corridors": 162,
+   "concentration": 159.0,
+   "front_km": 47.1,
+   "widest_km": 13.3,
+   "row0": 2400,
+   "row1": 2500
+  },
+  {
+   "lat": 38.15271442385965,
+   "corridors": 142,
+   "concentration": 142.0,
+   "front_km": 38.3,
+   "widest_km": 12.0,
+   "row0": 2500,
+   "row1": 2600
+  },
+  {
+   "lat": 38.10802378203111,
+   "corridors": 133,
+   "concentration": 132.0,
+   "front_km": 38.45,
+   "widest_km": 17.05,
+   "row0": 2600,
+   "row1": 2700
+  },
+  {
+   "lat": 38.06333234578269,
+   "corridors": 91,
+   "concentration": 90.0,
+   "front_km": 34.55,
+   "widest_km": 14.25,
+   "row0": 2700,
+   "row1": 2800
+  },
+  {
+   "lat": 38.018640116512394,
+   "corridors": 53,
+   "concentration": 42.0,
+   "front_km": 37.5,
+   "widest_km": 15.2,
+   "row0": 2800,
+   "row1": 2900
+  },
+  {
+   "lat": 37.97394709561489,
+   "corridors": 38,
+   "concentration": 38.0,
+   "front_km": 36.15,
+   "widest_km": 16.55,
+   "row0": 2900,
+   "row1": 3000
+  },
+  {
+   "lat": 37.92925328448157,
+   "corridors": 34,
+   "concentration": 34.0,
+   "front_km": 36.85,
+   "widest_km": 15.75,
+   "row0": 3000,
+   "row1": 3100
+  },
+  {
+   "lat": 37.88455868450053,
+   "corridors": 25,
+   "concentration": 25.0,
+   "front_km": 23.05,
+   "widest_km": 10.4,
+   "row0": 3100,
+   "row1": 3200
+  }
+ ],
+ "narrowest": [
+  {
+   "lat": 39.18037665959227,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 1.2,
+   "widest_km": 0.65,
+   "row0": 200,
+   "row1": 300
+  },
+  {
+   "lat": 39.26971812391011,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 2.05,
+   "widest_km": 1.2,
+   "row0": 0,
+   "row1": 100
+  },
+  {
+   "lat": 39.225047807001886,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 2.4,
+   "widest_km": 1.45,
+   "row0": 100,
+   "row1": 200
+  },
+  {
+   "lat": 38.51021079050424,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 2.75,
+   "widest_km": 1.75,
+   "row0": 1700,
+   "row1": 1800
+  },
+  {
+   "lat": 39.13570468316818,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.0,
+   "widest_km": 2.3,
+   "row0": 300,
+   "row1": 400
+  },
+  {
+   "lat": 38.73361983318633,
+   "corridors": 325,
+   "concentration": 325.0,
+   "front_km": 3.15,
+   "widest_km": 1.6,
+   "row0": 1200,
+   "row1": 1300
+  }
+ ],
+ "assumptions": {
+  "slope_halt_deg": 22.0,
+  "altitude_hard_m": 1200.0,
+  "water_need_m": 4000.0,
+  "paleo_scenario": "moderate",
+  "season": "winter"
+ }
+}

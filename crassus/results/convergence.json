@@ -1,0 +1,522 @@
+{
+ "near_m": 200.0,
+ "road_m": 500.0,
+ "lines": {
+  "drawn": [
+   "line 2",
+   "yellow sketch",
+   "yellow line",
+   "yellow line 2",
+   "best path"
+  ],
+  "chains": [
+   "west chain, free",
+   "west chain, south of the mouth",
+   "west chain, at the mouth",
+   "west chain, north of the mouth",
+   "west chain, through the road node",
+   "Serre chain free",
+   "Serre chain W38.69-E38.67",
+   "Serre chain W38.69-E38.71",
+   "Serre chain W38.69-E38.75",
+   "Serre chain W38.73-E38.67",
+   "Serre chain W38.73-E38.71",
+   "Serre chain W38.73-E38.75",
+   "Serre chain W38.77-E38.67",
+   "Serre chain W38.77-E38.71",
+   "Serre chain W38.77-E38.75",
+   "connection free",
+   "connection W38.69",
+   "connection W38.73",
+   "connection W38.77"
+  ],
+  "traverses": [
+   "S01",
+   "S02",
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "S08",
+   "S09",
+   "S10",
+   "S11",
+   "S12",
+   "S13",
+   "S14",
+   "S15",
+   "S16",
+   "S17",
+   "S18",
+   "S19",
+   "S20",
+   "S21",
+   "S22",
+   "S23",
+   "S24",
+   "S25",
+   "S26",
+   "S27",
+   "S28",
+   "S29",
+   "S30",
+   "S31",
+   "S32",
+   "S33",
+   "S34",
+   "S35"
+  ]
+ },
+ "share_converging": 0.3406583860992019,
+ "share_by_families": {
+  "0": 0.27113932916347244,
+  "1": 0.3882022847373257,
+  "2": 0.2153705077294127,
+  "3": 0.12528787836978922
+ },
+ "sites": [
+  {
+   "lat": 38.7511,
+   "lon": 16.3042,
+   "length_km": 1.4090645401125186,
+   "zone": "west",
+   "pins": [
+    "t 36 øv",
+    "t 41 øv"
+   ],
+   "types": [
+    "T"
+   ],
+   "lines_met": {
+    "drawn": 1,
+    "chains": 5,
+    "traverses": 4
+   },
+   "lines": {
+    "drawn": [
+     "best path"
+    ],
+    "chains": [
+     "west chain, at the mouth",
+     "west chain, free",
+     "west chain, north of the mouth",
+     "west chain, south of the mouth",
+     "west chain, through the road node"
+    ],
+    "traverses": [
+     "S01",
+     "S02",
+     "S15",
+     "S19"
+    ]
+   },
+   "anchors": [
+    "crosses Hipponion-Scolacium, Tabula Peutingeriana (nearest 4 m)"
+   ],
+   "max_lines_at_once": 10,
+   "wall": 0.8475663356570736,
+   "least_climb_median_m": 16.467589474877684,
+   "water_behind_min": [
+    20.08846485769775,
+    15.704842863735356
+   ]
+  },
+  {
+   "lat": 38.7545,
+   "lon": 16.2866,
+   "length_km": 1.0967150471122824,
+   "zone": "west",
+   "pins": [
+    "t31 øv",
+    "T 34 sn"
+   ],
+   "types": [
+    "K",
+    "P",
+    "T"
+   ],
+   "lines_met": {
+    "drawn": 1,
+    "chains": 5,
+    "traverses": 4
+   },
+   "lines": {
+    "drawn": [
+     "best path"
+    ],
+    "chains": [
+     "west chain, at the mouth",
+     "west chain, free",
+     "west chain, north of the mouth",
+     "west chain, south of the mouth",
+     "west chain, through the road node"
+    ],
+    "traverses": [
+     "S01",
+     "S02",
+     "S15",
+     "S19"
+    ]
+   },
+   "anchors": [
+    "crosses Hipponion-Scolacium, Tabula Peutingeriana (nearest 69 m)"
+   ],
+   "max_lines_at_once": 7,
+   "wall": 0.11593509843288392,
+   "least_climb_median_m": 21.539854027388515,
+   "water_behind_min": [
+    20.745963086327155,
+    12.23027886250074
+   ]
+  },
+  {
+   "lat": 38.7735,
+   "lon": 16.224,
+   "length_km": 1.571404356306025,
+   "zone": "west",
+   "pins": [
+    "Å1",
+    "T5 sn"
+   ],
+   "types": [
+    "K",
+    "P",
+    "T",
+    "Å"
+   ],
+   "lines_met": {
+    "drawn": 1,
+    "chains": 2,
+    "traverses": 3
+   },
+   "lines": {
+    "drawn": [
+     "best path"
+    ],
+    "chains": [
+     "west chain, at the mouth",
+     "west chain, free"
+    ],
+    "traverses": [
+     "S03",
+     "S06",
+     "S15"
+    ]
+   },
+   "anchors": [
+    "crosses via ab Regio ad Capuam, Vibo to the Savuto (nearest 326 m)"
+   ],
+   "max_lines_at_once": 6,
+   "wall": 0.07440955554474754,
+   "least_climb_median_m": 23.76762718760949,
+   "water_behind_min": [
+    1.3933417885477302,
+    0.33845112880364836
+   ]
+  },
+  {
+   "lat": 38.7456,
+   "lon": 16.3471,
+   "length_km": 1.7441832188734088,
+   "zone": "serre",
+   "pins": [
+    "t49 øv fjelltopp",
+    "t52 øv"
+   ],
+   "types": [
+    "T"
+   ],
+   "lines_met": {
+    "drawn": 1,
+    "chains": 8,
+    "traverses": 6
+   },
+   "lines": {
+    "drawn": [
+     "best path"
+    ],
+    "chains": [
+     "Serre chain W38.73-E38.67",
+     "Serre chain W38.73-E38.71",
+     "connection W38.73",
+     "west chain, at the mouth",
+     "west chain, free",
+     "west chain, north of the mouth",
+     "west chain, south of the mouth",
+     "west chain, through the road node"
+    ],
+    "traverses": [
+     "S01",
+     "S02",
+     "S03",
+     "S04",
+     "S15",
+     "S19"
+    ]
+   },
+   "anchors": [],
+   "max_lines_at_once": 12,
+   "wall": 0.4536480813367476,
+   "least_climb_median_m": 14.480189980964553,
+   "water_behind_min": [
+    23.119243111877985,
+    39.23687806043961
+   ]
+  },
+  {
+   "lat": 38.7111,
+   "lon": 16.3822,
+   "length_km": 2.6560890488216318,
+   "zone": "serre",
+   "pins": [
+    "t57 øv",
+    "R6 øv"
+   ],
+   "types": [
+    "R",
+    "T"
+   ],
+   "lines_met": {
+    "drawn": 2,
+    "chains": 4,
+    "traverses": 7
+   },
+   "lines": {
+    "drawn": [
+     "best path",
+     "yellow line"
+    ],
+    "chains": [
+     "Serre chain W38.69-E38.71",
+     "Serre chain W38.69-E38.75",
+     "connection W38.73",
+     "connection W38.77"
+    ],
+    "traverses": [
+     "S08",
+     "S09",
+     "S11",
+     "S16",
+     "S19",
+     "S21",
+     "S33"
+    ]
+   },
+   "anchors": [],
+   "max_lines_at_once": 11,
+   "wall": 0.6682987933933209,
+   "least_climb_median_m": 16.260290939225797,
+   "water_behind_min": [
+    null,
+    null
+   ]
+  },
+  {
+   "lat": 38.7581,
+   "lon": 16.2786,
+   "length_km": 1.0434815202568168,
+   "zone": "west",
+   "pins": [
+    "t 25 øv",
+    "t29 øv"
+   ],
+   "types": [
+    "F",
+    "K",
+    "P",
+    "T"
+   ],
+   "lines_met": {
+    "drawn": 0,
+    "chains": 4,
+    "traverses": 5
+   },
+   "lines": {
+    "drawn": [],
+    "chains": [
+     "west chain, at the mouth",
+     "west chain, free",
+     "west chain, north of the mouth",
+     "west chain, south of the mouth"
+    ],
+    "traverses": [
+     "S02",
+     "S05",
+     "S10",
+     "S12",
+     "S15"
+    ]
+   },
+   "anchors": [],
+   "max_lines_at_once": 9,
+   "wall": 0.14692665193909973,
+   "least_climb_median_m": 31.541312460093422,
+   "water_behind_min": [
+    9.695269079292395,
+    15.405840133949367
+   ]
+  },
+  {
+   "lat": 38.6729,
+   "lon": 16.4176,
+   "length_km": 2.311178182276608,
+   "zone": "serre",
+   "pins": [
+    "Å3 øv",
+    "T 64 øv"
+   ],
+   "types": [
+    "P",
+    "T",
+    "Å"
+   ],
+   "lines_met": {
+    "drawn": 3,
+    "chains": 3,
+    "traverses": 3
+   },
+   "lines": {
+    "drawn": [
+     "best path",
+     "line 2",
+     "yellow line"
+    ],
+    "chains": [
+     "Serre chain W38.69-E38.67",
+     "connection W38.73",
+     "connection W38.77"
+    ],
+    "traverses": [
+     "S14",
+     "S23",
+     "S32"
+    ]
+   },
+   "anchors": [],
+   "max_lines_at_once": 7,
+   "wall": 0.16326249205683563,
+   "least_climb_median_m": 37.87266302295029,
+   "water_behind_min": [
+    null,
+    null
+   ]
+  },
+  {
+   "lat": 38.7656,
+   "lon": 16.2521,
+   "length_km": 0.6805945573861026,
+   "zone": "west",
+   "pins": [
+    "T16 øv",
+    "Å 2  åpent mellom f1 og å2 mot sør vest"
+   ],
+   "types": [
+    "F",
+    "K",
+    "P",
+    "T"
+   ],
+   "lines_met": {
+    "drawn": 0,
+    "chains": 4,
+    "traverses": 1
+   },
+   "lines": {
+    "drawn": [],
+    "chains": [
+     "west chain, at the mouth",
+     "west chain, free",
+     "west chain, north of the mouth",
+     "west chain, south of the mouth"
+    ],
+    "traverses": [
+     "S03"
+    ]
+   },
+   "anchors": [],
+   "max_lines_at_once": 5,
+   "wall": 0.6061827651258914,
+   "least_climb_median_m": 45.55092805533593,
+   "water_behind_min": [
+    17.124374326651676,
+    8.632158740080524
+   ]
+  },
+  {
+   "lat": 38.747,
+   "lon": 16.329,
+   "length_km": 0.6193064580917617,
+   "zone": "west",
+   "pins": [
+    "t 44 øv",
+    "T46 øv  -O"
+   ],
+   "types": [
+    "K",
+    "T"
+   ],
+   "lines_met": {
+    "drawn": 1,
+    "chains": 0,
+    "traverses": 3
+   },
+   "lines": {
+    "drawn": [
+     "best path"
+    ],
+    "chains": [],
+    "traverses": [
+     "S01",
+     "S02",
+     "S15"
+    ]
+   },
+   "anchors": [],
+   "max_lines_at_once": 4,
+   "wall": 0.0,
+   "least_climb_median_m": 6.844264257186751,
+   "water_behind_min": [
+    14.743814754169216,
+    3.6327994819885934
+   ]
+  },
+  {
+   "lat": 38.6791,
+   "lon": 16.5176,
+   "length_km": 0.3889238402609517,
+   "zone": "east",
+   "pins": [
+    "t79 øv",
+    "t81 øv"
+   ],
+   "types": [
+    "P",
+    "T"
+   ],
+   "lines_met": {
+    "drawn": 1,
+    "chains": 0,
+    "traverses": 2
+   },
+   "lines": {
+    "drawn": [
+     "best path"
+    ],
+    "chains": [],
+    "traverses": [
+     "S14",
+     "S22"
+    ]
+   },
+   "anchors": [],
+   "max_lines_at_once": 3,
+   "wall": 0.0,
+   "least_climb_median_m": 10.131013354291895,
+   "water_behind_min": [
+    null,
+    null
+   ]
+  }
+ ]
+}

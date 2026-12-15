@@ -1,0 +1,254 @@
+{
+  "window_lonlat": [
+    16.13,
+    38.68,
+    16.33,
+    38.86
+  ],
+  "scenario": "moderate",
+  "season": "winter",
+  "slope_factor": {
+    "18.0": {
+      "0": 1.0,
+      "5": 1.88,
+      "10": 3.48,
+      "15": 5.56,
+      "22": 9.11,
+      "30": 13.91,
+      "45": 24.72,
+      "60": 37.51
+    },
+    "22.0": {
+      "0": 1.0,
+      "5": 1.65,
+      "10": 2.84,
+      "15": 4.38,
+      "22": 7.0,
+      "30": 10.55,
+      "45": 18.55,
+      "60": 28.02
+    },
+    "28.0": {
+      "0": 1.0,
+      "5": 1.45,
+      "10": 2.28,
+      "15": 3.35,
+      "22": 5.18,
+      "30": 7.65,
+      "45": 13.22,
+      "60": 19.82
+    }
+  },
+  "flat_ground": {
+    "steps": 72426,
+    "median_cost_per_m": 1.0288560485839844
+  },
+  "orientation": {
+    "valley_cells": 7904,
+    "median_across_over_along": 1.713304153533489,
+    "share_across_dearer": 0.7798582995951417,
+    "median_10m_over_50m_across": 1.1693793437270368,
+    "by_depth": {
+      "12-25 m": {
+        "cells": 4591,
+        "median_across_over_along": 1.4995690853601622,
+        "share_across_dearer": 0.7209758222609454,
+        "median_10m_over_50m_across": 1.1705202026843933
+      },
+      "25-50 m": {
+        "cells": 2847,
+        "median_across_over_along": 1.9917364329091112,
+        "share_across_dearer": 0.8468563400070249,
+        "median_10m_over_50m_across": 1.1709749527275493
+      },
+      "50- m": {
+        "cells": 466,
+        "median_across_over_along": 2.830786028681759,
+        "share_across_dearer": 0.9506437768240343,
+        "median_10m_over_50m_across": 1.1387217400481924
+      }
+    }
+  },
+  "narrow_ravines": {
+    "trench_scale_m": [
+      30.0,
+      80.0
+    ],
+    "min_depth_m": 5.0,
+    "steps_crossing": 8525,
+    "median_10m_over_50m": 1.4503811597824097,
+    "p90_10m_over_50m": 3.908644914627075,
+    "steps_crossing_nothing": 407944,
+    "median_10m_over_50m_nothing": 1.0031764507293701
+  },
+  "flat_water": [
+    {
+      "lon": 16.23838268781355,
+      "lat": 38.73956281183458,
+      "area_km2": 1.0501,
+      "elev_m": 45.0
+    }
+  ],
+  "paths": {
+    "profile": [
+      {
+        "start": 113525,
+        "cost": 37880.57858516007,
+        "length_m": 27944.826817189067,
+        "cheapest": false
+      },
+      {
+        "start": 113559,
+        "cost": 35718.19874361916,
+        "length_m": 26772.03461105328,
+        "cheapest": false
+      },
+      {
+        "start": 113594,
+        "cost": 35289.94095513165,
+        "length_m": 26007.821048680187,
+        "cheapest": false
+      },
+      {
+        "start": 113628,
+        "cost": 34746.40763658271,
+        "length_m": 26600.71426749364,
+        "cheapest": false
+      },
+      {
+        "start": 113663,
+        "cost": 34477.57784770536,
+        "length_m": 25872.89680818844,
+        "cheapest": false
+      },
+      {
+        "start": 113697,
+        "cost": 32498.537788912676,
+        "length_m": 25177.922061357855,
+        "cheapest": false
+      },
+      {
+        "start": 113732,
+        "cost": 33427.532462437666,
+        "length_m": 26617.871555019025,
+        "cheapest": false
+      },
+      {
+        "start": 113766,
+        "cost": 33852.93980601026,
+        "length_m": 27024.978336205568,
+        "cheapest": false
+      },
+      {
+        "start": 113801,
+        "cost": 34652.58000318014,
+        "length_m": 26343.60748630709,
+        "cheapest": false
+      },
+      {
+        "start": 113835,
+        "cost": 36171.4571498376,
+        "length_m": 27250.71426749364,
+        "cheapest": false
+      },
+      {
+        "start": 113870,
+        "cost": 40478.13221008909,
+        "length_m": 29107.82104868019,
+        "cheapest": false
+      },
+      {
+        "start": 113904,
+        "cost": 45669.88973554442,
+        "length_m": 30773.506473629426,
+        "cheapest": false
+      },
+      {
+        "start": 113695,
+        "cost": 32287.081560629656,
+        "length_m": 25107.2113832392,
+        "cheapest": true
+      }
+    ],
+    "august": [
+      {
+        "start": 113525,
+        "cost": 45766.67068368417,
+        "length_m": 27727.66952966369,
+        "cheapest": false
+      },
+      {
+        "start": 113559,
+        "cost": 43499.728102186884,
+        "length_m": 26772.034611053285,
+        "cheapest": false
+      },
+      {
+        "start": 113594,
+        "cost": 42357.21914023827,
+        "length_m": 25871.424945612293,
+        "cheapest": false
+      },
+      {
+        "start": 113628,
+        "cost": 43993.28365566792,
+        "length_m": 26124.978336205568,
+        "cheapest": false
+      },
+      {
+        "start": 113663,
+        "cost": 43224.8643136917,
+        "length_m": 25460.764773832474,
+        "cheapest": false
+      },
+      {
+        "start": 113697,
+        "cost": 41171.953687214256,
+        "length_m": 25377.922061357855,
+        "cheapest": false
+      },
+      {
+        "start": 113732,
+        "cost": 42925.13818600115,
+        "length_m": 26452.186130069786,
+        "cheapest": false
+      },
+      {
+        "start": 113766,
+        "cost": 44776.155848386006,
+        "length_m": 27342.135623730952,
+        "cheapest": false
+      },
+      {
+        "start": 113801,
+        "cost": 43479.21576901886,
+        "length_m": 26148.63273947651,
+        "cheapest": false
+      },
+      {
+        "start": 113835,
+        "cost": 46819.99012829747,
+        "length_m": 27280.00358937499,
+        "cheapest": false
+      },
+      {
+        "start": 113870,
+        "cost": 51040.169873845996,
+        "length_m": 28766.39969244288,
+        "cheapest": false
+      },
+      {
+        "start": 113904,
+        "cost": 57189.40097230123,
+        "length_m": 30466.39969244288,
+        "cheapest": false
+      },
+      {
+        "start": 113694,
+        "cost": 40869.28888018996,
+        "length_m": 25327.92206135786,
+        "cheapest": true
+      }
+    ]
+  }
+}

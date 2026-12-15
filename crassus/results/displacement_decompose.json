@@ -1,0 +1,57 @@
+{
+ "n_per_setting": 100,
+ "gap_km": 10.0,
+ "overall_slope": 1.421061549053675,
+ "overall_residual_rmse_km": 10.79248276966699,
+ "start_band_shift_km": 44.76652558801789,
+ "landfall_shift_km": 53.474964498785326,
+ "n_outcomes": 2,
+ "outcomes": [
+  {
+   "mean_landfall_lat": 38.2597,
+   "n_settings": 8,
+   "landfall_spread_km": 8.09,
+   "start_band_spanned_km": 25.0,
+   "within_outcome_slope": 0.3133,
+   "offsets_km": [
+    -25.0,
+    -12.5,
+    0.0
+   ],
+   "width_factors": [
+    0.333,
+    1.0,
+    3.0
+   ]
+  },
+  {
+   "mean_landfall_lat": 38.71332,
+   "n_settings": 7,
+   "landfall_spread_km": 1.1,
+   "start_band_spanned_km": 21.5,
+   "within_outcome_slope": 0.0412,
+   "offsets_km": [
+    0.0,
+    12.5,
+    25.0
+   ],
+   "width_factors": [
+    0.333,
+    1.0,
+    3.0
+   ]
+  }
+ ],
+ "outcome_separation_km": [
+  50.4
+ ],
+ "max_within_outcome_spread_km": 8.09,
+ "sensitivity_of_count_to_gap": {
+  "5.0": 2,
+  "10.0": 2,
+  "20.0": 2,
+  "40.0": 2
+ },
+ "outcome_entropy_bits": 0.997,
+ "outcome_entropy_ceiling_bits": 1.0
+}

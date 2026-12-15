@@ -1,0 +1,80 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "L0b_schematic_37km",
+    "note": "Schematic reconstruction. Polyline length 37.19 km against a ruler reading of 37.51 km on the screenshot; the difference is meander the reconstruction does not carry.",
+    "positional_uncertainty_km": "2 to 5",
+    "source": "reconstructed by eye from a Google Earth screenshot",
+    "straight_chord_length_km": 37.19
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      16.228,
+      38.918
+     ],
+     [
+      16.258,
+      38.906
+     ],
+     [
+      16.29,
+      38.893
+     ],
+     [
+      16.32,
+      38.88
+     ],
+     [
+      16.35,
+      38.868
+     ],
+     [
+      16.378,
+      38.855
+     ],
+     [
+      16.4,
+      38.838
+     ],
+     [
+      16.418,
+      38.818
+     ],
+     [
+      16.43,
+      38.796
+     ],
+     [
+      16.44,
+      38.775
+     ],
+     [
+      16.452,
+      38.755
+     ],
+     [
+      16.468,
+      38.74
+     ],
+     [
+      16.49,
+      38.727
+     ],
+     [
+      16.515,
+      38.717
+     ],
+     [
+      16.538,
+      38.708
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "params": {
+  "scale": "regional",
+  "resolution_m": 50.0,
+  "scenario": "moderate",
+  "logistic_weight": 0.0,
+  "a_impassable": 6.0,
+  "connectivity": 8,
+  "a_weights": {
+   "slope": 0.3,
+   "ruggedness": 0.15,
+   "incision": 0.25,
+   "channel": 0.2,
+   "wetland": 0.1
+  },
+  "l_weights": {
+   "water_north": 0.3,
+   "lateral_mobility": 0.25,
+   "observation": 0.2,
+   "reserve_ground": 0.15,
+   "supply_access": 0.1
+  },
+  "a_free": 1.5,
+  "a_scale": 10.0,
+  "b_garrison": 0.12
+ },
+ "result": {
+  "L1_km": 35.045022170581774,
+  "L1_raw_km": 38.90609665440988,
+  "L2_km": 5.592444392700839,
+  "L2_hard_km": 4.414268948650247,
+  "L3_km": 35.045022170581774,
+  "cost": 13093.734725185397,
+  "n_cells": 659,
+  "mean_sufficiency": 0.8359606266021729,
+  "frac_free": 0.48254931714719274,
+  "separates_anchor": true,
+  "runtime_s": 12.4,
+  "west_terminus": [
+   16.21135,
+   38.77492
+  ],
+  "east_terminus": [
+   16.53248,
+   38.70913
+  ]
+ }
+}

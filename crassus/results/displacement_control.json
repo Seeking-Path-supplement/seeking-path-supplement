@@ -1,0 +1,194 @@
+{
+  "n_per_setting": 100,
+  "offsets_km": [
+    -25.0,
+    -12.5,
+    0.0,
+    12.5,
+    25.0
+  ],
+  "width_factors": [
+    0.3333333333333333,
+    1.0,
+    3.0
+  ],
+  "base_half_span_km": 12.0,
+  "settings": [
+    {
+      "offset_km": -25.0,
+      "width_factor": 0.3333333333333333,
+      "half_span_km": 4.0,
+      "n_starts": 160,
+      "n_traverses": 97,
+      "median_start_lat": 38.45760439703118,
+      "median_landfall_lat": 38.23478691037364,
+      "median_landfall_lon": 16.2663390713146,
+      "landfall_spread_km": 0.13947766236797898
+    },
+    {
+      "offset_km": -12.5,
+      "width_factor": 0.3333333333333333,
+      "half_span_km": 4.0,
+      "n_starts": 160,
+      "n_traverses": 100,
+      "median_start_lat": 38.576142030389015,
+      "median_landfall_lat": 38.25444245558086,
+      "median_landfall_lon": 16.281211064551115,
+      "landfall_spread_km": 1.1178314582183275
+    },
+    {
+      "offset_km": 0.0,
+      "width_factor": 0.3333333333333333,
+      "half_span_km": 4.0,
+      "n_starts": 160,
+      "n_traverses": 95,
+      "median_start_lat": 38.6824493546262,
+      "median_landfall_lat": 38.30756500598376,
+      "median_landfall_lon": 16.362670332219274,
+      "landfall_spread_km": 23.40333185712214
+    },
+    {
+      "offset_km": 12.5,
+      "width_factor": 0.3333333333333333,
+      "half_span_km": 4.0,
+      "n_starts": 160,
+      "n_traverses": 100,
+      "median_start_lat": 38.77824143089401,
+      "median_landfall_lat": 38.7131685999325,
+      "median_landfall_lon": 16.53376646063834,
+      "landfall_spread_km": 0.3292608758248869
+    },
+    {
+      "offset_km": 25.0,
+      "width_factor": 0.3333333333333333,
+      "half_span_km": 4.0,
+      "n_starts": 160,
+      "n_traverses": 100,
+      "median_start_lat": 38.89284937117574,
+      "median_landfall_lat": 38.716594318697354,
+      "median_landfall_lon": 16.534358064596816,
+      "landfall_spread_km": 0.5887700350129619
+    },
+    {
+      "offset_km": -25.0,
+      "width_factor": 1.0,
+      "half_span_km": 12.0,
+      "n_starts": 480,
+      "n_traverses": 98,
+      "median_start_lat": 38.48302685103561,
+      "median_landfall_lat": 38.2351867562073,
+      "median_landfall_lon": 16.267427781211836,
+      "landfall_spread_km": 0.8793415615456277
+    },
+    {
+      "offset_km": -12.5,
+      "width_factor": 1.0,
+      "half_span_km": 12.0,
+      "n_starts": 480,
+      "n_traverses": 99,
+      "median_start_lat": 38.569318307199694,
+      "median_landfall_lat": 38.25494747312986,
+      "median_landfall_lon": 16.282091843400572,
+      "landfall_spread_km": 2.1429537349613805
+    },
+    {
+      "offset_km": 0.0,
+      "width_factor": 1.0,
+      "half_span_km": 12.0,
+      "n_starts": 480,
+      "n_traverses": 98,
+      "median_start_lat": 38.699537118627575,
+      "median_landfall_lat": 38.7067117202041,
+      "median_landfall_lon": 16.53082167385058,
+      "landfall_spread_km": 24.24856141177523
+    },
+    {
+      "offset_km": 12.5,
+      "width_factor": 1.0,
+      "half_span_km": 12.0,
+      "n_starts": 480,
+      "n_traverses": 100,
+      "median_start_lat": 38.792933337475944,
+      "median_landfall_lat": 38.7131501282646,
+      "median_landfall_lon": 16.533196351514775,
+      "landfall_spread_km": 0.35007387955364566
+    },
+    {
+      "offset_km": 25.0,
+      "width_factor": 1.0,
+      "half_span_km": 12.0,
+      "n_starts": 480,
+      "n_traverses": 100,
+      "median_start_lat": 38.885849850603854,
+      "median_landfall_lat": 38.71637097406341,
+      "median_landfall_lon": 16.534430886875466,
+      "landfall_spread_km": 1.642193016212232
+    },
+    {
+      "offset_km": -25.0,
+      "width_factor": 3.0,
+      "half_span_km": 36.0,
+      "n_starts": 1440,
+      "n_traverses": 81,
+      "median_start_lat": 38.54447601952221,
+      "median_landfall_lat": 38.25288939806438,
+      "median_landfall_lon": 16.2764814138673,
+      "landfall_spread_km": 20.07065030406197
+    },
+    {
+      "offset_km": -12.5,
+      "width_factor": 3.0,
+      "half_span_km": 36.0,
+      "n_starts": 1440,
+      "n_traverses": 98,
+      "median_start_lat": 38.54789503629313,
+      "median_landfall_lat": 38.24852560983148,
+      "median_landfall_lon": 16.277153539544866,
+      "landfall_spread_km": 24.11521128845204
+    },
+    {
+      "offset_km": 0.0,
+      "width_factor": 3.0,
+      "half_span_km": 36.0,
+      "n_starts": 1440,
+      "n_traverses": 99,
+      "median_start_lat": 38.66719726213615,
+      "median_landfall_lat": 38.28923592481865,
+      "median_landfall_lon": 16.318008230346045,
+      "landfall_spread_km": 25.775075286286658
+    },
+    {
+      "offset_km": 12.5,
+      "width_factor": 3.0,
+      "half_span_km": 36.0,
+      "n_starts": 1440,
+      "n_traverses": 100,
+      "median_start_lat": 38.733563221685145,
+      "median_landfall_lat": 38.71218285222556,
+      "median_landfall_lon": 16.532531957681705,
+      "landfall_spread_km": 25.081887708941537
+    },
+    {
+      "offset_km": 25.0,
+      "width_factor": 3.0,
+      "half_span_km": 36.0,
+      "n_starts": 1440,
+      "n_traverses": 99,
+      "median_start_lat": 38.860640412020814,
+      "median_landfall_lat": 38.7150846604155,
+      "median_landfall_lon": 16.534143732052684,
+      "landfall_spread_km": 17.7468847117033
+    }
+  ],
+  "displacement_slope": 1.421061549053675,
+  "slope_residual_rmse_km": 10.79248276966699,
+  "start_band_shift_km": 44.76652558801789,
+  "landfall_shift_km": 53.474964498785326,
+  "median_landfall_by_width": {
+    "0.333": 38.30756500598376,
+    "1.000": 38.7067117202041,
+    "3.000": 38.28923592481865
+  },
+  "landfall_range_across_widths_km": 46.39492009277578,
+  "seconds": 1587.2
+}

@@ -1,0 +1,24 @@
+[project]
+name = "crassus-line"
+version = "0.1.0"
+description = "Preregistered least-cost reconstruction of the Crassus barrier across the Catanzaro isthmus, 71 BC"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "rasterio>=1.3",
+    "pyproj>=3.6",
+    "shapely>=2.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+geo = ["geopandas", "fiona"]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,683 @@
+{
+ "pins": 79,
+ "seasons": {
+  "winter": {
+   "threshold_km2": 0.5,
+   "all": {
+    "length_km": 19.200431842297963,
+    "behind_median_min": 17.825982492230235,
+    "behind_bands": [
+     0.8159078414422432,
+     0.1840921585577568,
+     0.0
+    ],
+    "front_bands": [
+     0.93392311433101,
+     0.06607688566898998,
+     0.0
+    ],
+    "front_seen_within_60": 0.24374780386712525,
+    "only_front_seen_within_60": 0.0,
+    "none_within_60": 0.0
+   },
+   "west": {
+    "length_km": 14.817587358674981,
+    "behind_median_min": 14.551249338838343,
+    "behind_bands": [
+     0.9557527448664177,
+     0.044247255133582325,
+     0.0
+    ],
+    "front_bands": [
+     0.9579790255675892,
+     0.0420209744324108,
+     0.0
+    ],
+    "front_seen_within_60": 0.2997473213894915,
+    "only_front_seen_within_60": 0.0,
+    "none_within_60": 0.0
+   },
+   "serre": {
+    "length_km": 4.382844483622981,
+    "behind_median_min": 32.49355225959383,
+    "behind_bands": [
+     0.34311806281878104,
+     0.656881937181219,
+     0.0
+    ],
+    "front_bands": [
+     0.8525945233731373,
+     0.14740547662686274,
+     0.0
+    ],
+    "front_seen_within_60": 0.054423782439517114,
+    "only_front_seen_within_60": 0.0,
+    "none_within_60": 0.0
+   },
+   "dry_behind": []
+  },
+  "annual": {
+   "threshold_km2": 2.0,
+   "all": {
+    "length_km": 19.200431842297963,
+    "behind_median_min": 26.94611103402323,
+    "behind_bands": [
+     0.556969371322457,
+     0.31090508814892337,
+     0.13212554052861952
+    ],
+    "front_bands": [
+     0.4199025228640922,
+     0.371586625182318,
+     0.2085108519535897
+    ],
+    "front_seen_within_60": 0.12727163758043156,
+    "only_front_seen_within_60": 0.0,
+    "none_within_60": 0.13212554052861952
+   },
+   "west": {
+    "length_km": 14.817587358674981,
+    "behind_median_min": 21.64181341540558,
+    "behind_bands": [
+     0.6647440929705072,
+     0.2983776291505148,
+     0.03687827787897804
+    ],
+    "front_bands": [
+     0.49268265524810156,
+     0.33839091208272515,
+     0.16892643266917332
+    ],
+    "front_seen_within_60": 0.16425285127684489,
+    "only_front_seen_within_60": 0.0,
+    "none_within_60": 0.03687827787897804
+   },
+   "serre": {
+    "length_km": 4.382844483622981,
+    "behind_median_min": 58.41667090940919,
+    "behind_bands": [
+     0.19260295151356407,
+     0.3532581122602636,
+     0.4541389362261724
+    ],
+    "front_bands": [
+     0.17384634322877685,
+     0.48381519743139023,
+     0.3423384593398329
+    ],
+    "front_seen_within_60": 0.0022449872796975498,
+    "only_front_seen_within_60": 0.0,
+    "none_within_60": 0.4541389362261724
+   },
+   "dry_behind": [
+    {
+     "length_km": 1.9508119120069847,
+     "from": "t51 øv",
+     "to": "t 55 øv",
+     "zone": "serre",
+     "front_seen_within_60": 0.0
+    },
+    {
+     "length_km": 0.5464471041092481,
+     "from": "t 25 øv",
+     "to": "k 8 sn op fra f2",
+     "zone": "west",
+     "front_seen_within_60": 0.0
+    }
+   ]
+  },
+  "summer": {
+   "threshold_km2": 8.0,
+   "all": {
+    "length_km": 19.200431842297963,
+    "behind_median_min": 91.28821300488256,
+    "behind_bands": [
+     0.1657281209863224,
+     0.1314156167977806,
+     0.7028562622158969
+    ],
+    "front_bands": [
+     0.24528087175036492,
+     0.2577101467886324,
+     0.4970089814610026
+    ],
+    "front_seen_within_60": 0.16676163573044678,
+    "only_front_seen_within_60": 0.11791743236247394,
+    "none_within_60": 0.5849388298534229
+   },
+   "west": {
+    "length_km": 14.817587358674981,
+    "behind_median_min": 70.18584142383926,
+    "behind_bands": [
+     0.21474828623075784,
+     0.17028660147308672,
+     0.6149651122961555
+    ],
+    "front_bands": [
+     0.31783167841457843,
+     0.3339373670428769,
+     0.34823095454254466
+    ],
+    "front_seen_within_60": 0.21608750083582326,
+    "only_front_seen_within_60": 0.15279583432109548,
+    "none_within_60": 0.46216927797506
+   },
+   "serre": {
+    "length_km": 4.382844483622981,
+    "behind_median_min": 114.76524593286089,
+    "behind_bands": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "front_bands": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "front_seen_within_60": 0.0,
+    "only_front_seen_within_60": 0.0,
+    "none_within_60": 1.0
+   },
+   "dry_behind": [
+    {
+     "length_km": 6.946570871709774,
+     "from": "Å1",
+     "to": "k 8 sn op fra f2",
+     "zone": "west",
+     "front_seen_within_60": 0.326639868661952
+    },
+    {
+     "length_km": 4.89228913671261,
+     "from": "T46 øv  -O",
+     "to": "t 56 øv",
+     "zone": "serre",
+     "front_seen_within_60": 0.0
+    },
+    {
+     "length_km": 1.6515029995953001,
+     "from": "t 42 øv",
+     "to": "T46 øv  -O",
+     "zone": "west",
+     "front_seen_within_60": 0.0
+    }
+   ]
+  }
+ },
+ "pins_winter": [
+  {
+   "name": "Å1",
+   "behind_min": 1.3933417885477302,
+   "front_min": 0.23844718765201575,
+   "front_seen": true
+  },
+  {
+   "name": "K-øv1",
+   "behind_min": 14.377122220466894,
+   "front_min": 10.57317737820748,
+   "front_seen": false
+  },
+  {
+   "name": "T1",
+   "behind_min": 13.020182120947583,
+   "front_min": 10.402115069536787,
+   "front_seen": false
+  },
+  {
+   "name": "T2",
+   "behind_min": 5.057070437498129,
+   "front_min": 6.170052942769573,
+   "front_seen": false
+  },
+  {
+   "name": "k-sn 2",
+   "behind_min": 0.0,
+   "front_min": 0.0,
+   "front_seen": true
+  },
+  {
+   "name": "p1 sn",
+   "behind_min": 2.4699384624431833,
+   "front_min": 4.407408895646783,
+   "front_seen": false
+  },
+  {
+   "name": "T3 sn",
+   "behind_min": 3.5783632075919103,
+   "front_min": 7.326531628175561,
+   "front_seen": false
+  },
+  {
+   "name": "T4 sn",
+   "behind_min": 5.9173646389927175,
+   "front_min": 5.222110569524926,
+   "front_seen": false
+  },
+  {
+   "name": "T5 sn",
+   "behind_min": 0.33845112880364836,
+   "front_min": 0.7558540947005323,
+   "front_seen": true
+  },
+  {
+   "name": "T 6 sn",
+   "behind_min": 5.0562242736218375,
+   "front_min": 7.401204615624663,
+   "front_seen": true
+  },
+  {
+   "name": "T7 øv",
+   "behind_min": 11.092224351144322,
+   "front_min": 14.561993296949936,
+   "front_seen": false
+  },
+  {
+   "name": "T8 øv",
+   "behind_min": 13.853984207835728,
+   "front_min": 19.923982159634505,
+   "front_seen": false
+  },
+  {
+   "name": "T9 øv",
+   "behind_min": 16.237101750623523,
+   "front_min": 22.20188015133699,
+   "front_seen": false
+  },
+  {
+   "name": "t10 øv",
+   "behind_min": 18.679906944807442,
+   "front_min": 23.68976964707676,
+   "front_seen": false
+  },
+  {
+   "name": "t11 øv",
+   "behind_min": 22.73738518546623,
+   "front_min": 29.57813221209365,
+   "front_seen": false
+  },
+  {
+   "name": "t12 øv",
+   "behind_min": 25.49376879810708,
+   "front_min": 31.335479171067202,
+   "front_seen": false
+  },
+  {
+   "name": "T13 øv",
+   "behind_min": 31.114541866094733,
+   "front_min": 37.09287035816493,
+   "front_seen": false
+  },
+  {
+   "name": "T 14 øv",
+   "behind_min": 35.154339504831235,
+   "front_min": 27.525008315929334,
+   "front_seen": false
+  },
+  {
+   "name": "T15 øv",
+   "behind_min": 26.761092807117002,
+   "front_min": 21.77346754647518,
+   "front_seen": false
+  },
+  {
+   "name": "T16 øv",
+   "behind_min": 17.124374326651676,
+   "front_min": 10.895787902999247,
+   "front_seen": false
+  },
+  {
+   "name": "K3 øv",
+   "behind_min": 0.9975577047200517,
+   "front_min": 2.8199059739502688,
+   "front_seen": true
+  },
+  {
+   "name": "P2  sn",
+   "behind_min": 0.0,
+   "front_min": 0.0,
+   "front_seen": true
+  },
+  {
+   "name": "K4 øv",
+   "behind_min": 7.113850476561421,
+   "front_min": 6.706888700165023,
+   "front_seen": false
+  },
+  {
+   "name": "t 17 øv",
+   "behind_min": 5.285911185319121,
+   "front_min": 5.728062996595109,
+   "front_seen": true
+  },
+  {
+   "name": "f1 skrent mot t 17  front mot sø bratt",
+   "behind_min": 0.0,
+   "front_min": 0.0,
+   "front_seen": true
+  },
+  {
+   "name": "Å 2  åpent mellom f1 og å2 mot sør vest",
+   "behind_min": 8.632158740080524,
+   "front_min": 10.583346160201373,
+   "front_seen": true
+  },
+  {
+   "name": "K 5 øv",
+   "behind_min": 14.603559120035014,
+   "front_min": 15.989574134178923,
+   "front_seen": true
+  },
+  {
+   "name": "T18 øv",
+   "behind_min": 19.406236670934902,
+   "front_min": 21.951920237292004,
+   "front_seen": false
+  },
+  {
+   "name": "Stedsmarkt 19 øv",
+   "behind_min": 27.763883468596966,
+   "front_min": 24.731600930145806,
+   "front_seen": false
+  },
+  {
+   "name": "t20 øv",
+   "behind_min": 25.250738795006562,
+   "front_min": 22.677436243976793,
+   "front_seen": false
+  },
+  {
+   "name": "K5 øv",
+   "behind_min": 21.390435079059543,
+   "front_min": 23.00029495248835,
+   "front_seen": false
+  },
+  {
+   "name": "T 21 øv",
+   "behind_min": 23.77124917422167,
+   "front_min": 22.495924646746793,
+   "front_seen": true
+  },
+  {
+   "name": "T 22 øv",
+   "behind_min": 19.033983975734795,
+   "front_min": 13.38266049359722,
+   "front_seen": false
+  },
+  {
+   "name": "T 23 øv",
+   "behind_min": 14.076958801940316,
+   "front_min": 13.629336612737642,
+   "front_seen": false
+  },
+  {
+   "name": "t 25 øv",
+   "behind_min": 9.695269079292395,
+   "front_min": 11.618336111712168,
+   "front_seen": false
+  },
+  {
+   "name": "t 26 øv",
+   "behind_min": 3.463282640788692,
+   "front_min": 5.075820442717807,
+   "front_seen": true
+  },
+  {
+   "name": "k 6 sn bratt ned fra 2 26",
+   "behind_min": 0.0,
+   "front_min": 0.0,
+   "front_seen": true
+  },
+  {
+   "name": "p3 sn smalt",
+   "behind_min": 0.0,
+   "front_min": 0.0,
+   "front_seen": true
+  },
+  {
+   "name": "k7 sn bratt",
+   "behind_min": 5.4892715776012215,
+   "front_min": 6.749517926253576,
+   "front_seen": true
+  },
+  {
+   "name": "t27 øv  årsrygg åpen sv men stnger mot sørøst",
+   "behind_min": 8.962269847666622,
+   "front_min": 7.306738540898126,
+   "front_seen": true
+  },
+  {
+   "name": "F2 bratt ned fra t 27 stenger mot sør",
+   "behind_min": 0.0,
+   "front_min": 0.0,
+   "front_seen": true
+  },
+  {
+   "name": "k 8 sn op fra f2",
+   "behind_min": 4.891187951791443,
+   "front_min": 6.718623686954792,
+   "front_seen": true
+  },
+  {
+   "name": "p 4 smalt øst vst pass sør vest mot nord øst",
+   "behind_min": 4.225286360648083,
+   "front_min": 4.445549785489683,
+   "front_seen": false
+  },
+  {
+   "name": "t 28 øv",
+   "behind_min": 13.287616678063378,
+   "front_min": 14.47144124925479,
+   "front_seen": false
+  },
+  {
+   "name": "t29 øv",
+   "behind_min": 15.405840133949367,
+   "front_min": 13.403414607342906,
+   "front_seen": false
+  },
+  {
+   "name": "t 30 øv",
+   "behind_min": 15.095098379163325,
+   "front_min": 18.26873108605807,
+   "front_seen": false
+  },
+  {
+   "name": "t31 øv",
+   "behind_min": 20.745963086327155,
+   "front_min": 18.44817226646509,
+   "front_seen": true
+  },
+  {
+   "name": "t32 sn følger ryggen ut mot sør",
+   "behind_min": 10.60891854975992,
+   "front_min": 14.135701956133989,
+   "front_seen": false
+  },
+  {
+   "name": "t 33 øv",
+   "behind_min": 2.9350664396343595,
+   "front_min": 2.733760945756507,
+   "front_seen": true
+  },
+  {
+   "name": "K 9 øv stup ned mot elve dal skar",
+   "behind_min": 1.0581176877304075,
+   "front_min": 1.0601530230743461,
+   "front_seen": true
+  },
+  {
+   "name": "P 5 sn smalt elve pass",
+   "behind_min": 0.0,
+   "front_min": 0.0,
+   "front_seen": true
+  },
+  {
+   "name": "K10 sn",
+   "behind_min": 3.263567886579379,
+   "front_min": 4.4717557879386565,
+   "front_seen": false
+  },
+  {
+   "name": "T 34 sn",
+   "behind_min": 12.23027886250074,
+   "front_min": 14.273608078074444,
+   "front_seen": false
+  },
+  {
+   "name": "t 34b øv",
+   "behind_min": 20.87559233642688,
+   "front_min": 15.491062946766277,
+   "front_seen": false
+  },
+  {
+   "name": "t35 øv",
+   "behind_min": 18.932351902062273,
+   "front_min": 17.81436048395479,
+   "front_seen": false
+  },
+  {
+   "name": "t 36 øv",
+   "behind_min": 20.08846485769775,
+   "front_min": 12.881054534800636,
+   "front_seen": true
+  },
+  {
+   "name": "T37 øv",
+   "behind_min": 15.051871542765063,
+   "front_min": 9.460301752946782,
+   "front_seen": true
+  },
+  {
+   "name": "t 38 øv",
+   "behind_min": 13.357474969085445,
+   "front_min": 9.966985125627419,
+   "front_seen": false
+  },
+  {
+   "name": "t 39 øv",
+   "behind_min": 10.238693103013837,
+   "front_min": 7.685774759411418,
+   "front_seen": false
+  },
+  {
+   "name": "t40 øv",
+   "behind_min": 13.731686372126319,
+   "front_min": 5.337609260429672,
+   "front_seen": false
+  },
+  {
+   "name": "t 41 øv",
+   "behind_min": 15.704842863735356,
+   "front_min": 10.759812880888095,
+   "front_seen": false
+  },
+  {
+   "name": "t 42 øv",
+   "behind_min": 20.578014772858108,
+   "front_min": 11.545945169986584,
+   "front_seen": false
+  },
+  {
+   "name": "t 43 øv",
+   "behind_min": 23.65990441590123,
+   "front_min": 12.480585480259045,
+   "front_seen": false
+  },
+  {
+   "name": "t 44 øv",
+   "behind_min": 14.743814754169216,
+   "front_min": 12.778211395029388,
+   "front_seen": false
+  },
+  {
+   "name": "t 45 øv",
+   "behind_min": 11.069030255970391,
+   "front_min": 12.32455496202831,
+   "front_seen": false
+  },
+  {
+   "name": "t4b5 øv -O",
+   "behind_min": 9.904603796048324,
+   "front_min": 7.550539617881959,
+   "front_seen": false
+  },
+  {
+   "name": "k10 b øv -O",
+   "behind_min": 8.597254272312057,
+   "front_min": 3.63714760729828,
+   "front_seen": false
+  },
+  {
+   "name": "T46 øv  -O",
+   "behind_min": 3.6327994819885934,
+   "front_min": 3.6180385784941342,
+   "front_seen": false
+  },
+  {
+   "name": "T47 øv",
+   "behind_min": 16.173965158111592,
+   "front_min": 5.699220788417922,
+   "front_seen": false
+  },
+  {
+   "name": "t48 øv bratt åsrygg som løper øv med høydbåde foran og bak",
+   "behind_min": 21.651477548407954,
+   "front_min": 14.881804121203663,
+   "front_seen": false
+  },
+  {
+   "name": "t49 øv fjelltopp",
+   "behind_min": 23.119243111877985,
+   "front_min": 17.449133321250578,
+   "front_seen": false
+  },
+  {
+   "name": "t 50 øv",
+   "behind_min": 18.977892233974494,
+   "front_min": 14.27033031880765,
+   "front_seen": false
+  },
+  {
+   "name": "t51 øv",
+   "behind_min": 40.473037134930095,
+   "front_min": 31.64815411717765,
+   "front_seen": false
+  },
+  {
+   "name": "t52 øv",
+   "behind_min": 39.23687806043961,
+   "front_min": 26.17739340650512,
+   "front_seen": false
+  },
+  {
+   "name": "t 53 øv",
+   "behind_min": 32.1748305736764,
+   "front_min": 14.276420182658708,
+   "front_seen": false
+  },
+  {
+   "name": "t 54 øv",
+   "behind_min": 31.459010523208153,
+   "front_min": 25.10745758375998,
+   "front_seen": false
+  },
+  {
+   "name": "t 55 øv",
+   "behind_min": 38.585645746735445,
+   "front_min": 22.99958800473792,
+   "front_seen": false
+  },
+  {
+   "name": "t 55 øv",
+   "behind_min": 37.11669957840052,
+   "front_min": 16.797264983750093,
+   "front_seen": false
+  },
+  {
+   "name": "t 56 øv",
+   "behind_min": 25.029417933870345,
+   "front_min": 12.184462531241742,
+   "front_seen": false
+  }
+ ]
+}

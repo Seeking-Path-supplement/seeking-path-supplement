@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>L0b_schematic_37km</name>
+<description>Schematic reconstruction. Polyline length 37.19 km against a ruler reading of 37.51 km on the screenshot; the difference is meander the reconstruction does not carry. Positional uncertainty 2 to 5 km.</description>
+<Style id="l"><LineStyle><color>ff00a5ff</color><width>3</width></LineStyle></Style>
+<Placemark><name>L0b_schematic_37km</name><styleUrl>#l</styleUrl>
+<LineString><tessellate>1</tessellate><coordinates>16.228000,38.918000,0 16.258000,38.906000,0 16.290000,38.893000,0 16.320000,38.880000,0 16.350000,38.868000,0 16.378000,38.855000,0 16.400000,38.838000,0 16.418000,38.818000,0 16.430000,38.796000,0 16.440000,38.775000,0 16.452000,38.755000,0 16.468000,38.740000,0 16.490000,38.727000,0 16.515000,38.717000,0 16.538000,38.708000,0</coordinates></LineString></Placemark>
+</Document></kml>

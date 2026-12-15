@@ -1,0 +1,2279 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Forsvarstrase v2, pinned, Å1 to t81 øv",
+    "source": "Google Earth, pinned by the author; read from My Places (myplaces.kml, saved 2026-12-09T2226), folder 'Forsvarstrase v2'",
+    "note": "Pins in folder order, west to east. Held mainly to ridge lines for view and defensibility. The line is the straight segments between the pins.",
+    "pins": 113
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      16.21550197820014,
+      38.77945295518008
+     ],
+     [
+      16.22077542822833,
+      38.77877907173556
+     ],
+     [
+      16.22189985535904,
+      38.77861586441554
+     ],
+     [
+      16.22279501435415,
+      38.77664149943492
+     ],
+     [
+      16.22312206445753,
+      38.77529962470781
+     ],
+     [
+      16.22348219358093,
+      38.77405776568144
+     ],
+     [
+      16.2241476180683,
+      38.77341921783538
+     ],
+     [
+      16.2252806481925,
+      38.77150904228738
+     ],
+     [
+      16.22728699766445,
+      38.7696429119236
+     ],
+     [
+      16.22832705996541,
+      38.7680525392421
+     ],
+     [
+      16.23049861101872,
+      38.76718217093652
+     ],
+     [
+      16.23186727861284,
+      38.76727646971805
+     ],
+     [
+      16.23282938492604,
+      38.76723930229871
+     ],
+     [
+      16.23374217407403,
+      38.76674314887666
+     ],
+     [
+      16.235429846151,
+      38.76697925886878
+     ],
+     [
+      16.23646713708226,
+      38.76657795776487
+     ],
+     [
+      16.24033692936978,
+      38.76633597947553
+     ],
+     [
+      16.24329731242877,
+      38.76515959949839
+     ],
+     [
+      16.24662327726458,
+      38.76560830908242
+     ],
+     [
+      16.25115284193787,
+      38.76565851300199
+     ],
+     [
+      16.25311105520495,
+      38.7656366522938
+     ],
+     [
+      16.25343532539497,
+      38.76547552727101
+     ],
+     [
+      16.25448696628762,
+      38.7654486931808
+     ],
+     [
+      16.25587369058018,
+      38.76482132718623
+     ],
+     [
+      16.2571635893954,
+      38.76473888933225
+     ],
+     [
+      16.2591950208871,
+      38.76333145432252
+     ],
+     [
+      16.26024467504695,
+      38.76283376792971
+     ],
+     [
+      16.26178714024748,
+      38.76216175083554
+     ],
+     [
+      16.26485735619232,
+      38.76144463517565
+     ],
+     [
+      16.26703271171375,
+      38.76197140110921
+     ],
+     [
+      16.26876995566735,
+      38.76308987828748
+     ],
+     [
+      16.27106302023913,
+      38.76272275063128
+     ],
+     [
+      16.27374777851918,
+      38.76193792558141
+     ],
+     [
+      16.2746241128298,
+      38.7626326278471
+     ],
+     [
+      16.27582008436868,
+      38.76187666422636
+     ],
+     [
+      16.27667509235265,
+      38.76099946762349
+     ],
+     [
+      16.27693830769883,
+      38.7602556157985
+     ],
+     [
+      16.2771690557923,
+      38.75982708576698
+     ],
+     [
+      16.2774567270506,
+      38.75909961370571
+     ],
+     [
+      16.27822896707573,
+      38.75853435861803
+     ],
+     [
+      16.27890251210871,
+      38.75782845988524
+     ],
+     [
+      16.27922271920891,
+      38.75662321598892
+     ],
+     [
+      16.27924903514098,
+      38.75679584415952
+     ],
+     [
+      16.28065323784358,
+      38.75573131053272
+     ],
+     [
+      16.28354782633897,
+      38.75646959399895
+     ],
+     [
+      16.28620551827915,
+      38.75815070687408
+     ],
+     [
+      16.28717883034488,
+      38.75708279630373
+     ],
+     [
+      16.28586855510577,
+      38.75093771468107
+     ],
+     [
+      16.28837643856631,
+      38.74843659842396
+     ],
+     [
+      16.28897746985981,
+      38.74817581386386
+     ],
+     [
+      16.28949639982015,
+      38.74816236707408
+     ],
+     [
+      16.29063132307564,
+      38.74882566218998
+     ],
+     [
+      16.29084817487344,
+      38.75063245284547
+     ],
+     [
+      16.29377206459542,
+      38.74981590616399
+     ],
+     [
+      16.29599402177643,
+      38.75096469253546
+     ],
+     [
+      16.29906233459443,
+      38.75082805638223
+     ],
+     [
+      16.30299253090666,
+      38.75107955908611
+     ],
+     [
+      16.30693643927018,
+      38.75127331432745
+     ],
+     [
+      16.31012316370281,
+      38.75158023077978
+     ],
+     [
+      16.31227228165167,
+      38.75033192580835
+     ],
+     [
+      16.31548776579085,
+      38.75071201317287
+     ],
+     [
+      16.31785616148697,
+      38.74902485275395
+     ],
+     [
+      16.32140798554502,
+      38.74815116114783
+     ],
+     [
+      16.32787296089224,
+      38.74735578697187
+     ],
+     [
+      16.33261067011647,
+      38.74593636678804
+     ],
+     [
+      16.33433713050846,
+      38.74583099784987
+     ],
+     [
+      16.33558574735658,
+      38.74612304090454
+     ],
+     [
+      16.33440642206172,
+      38.74885383071947
+     ],
+     [
+      16.33998907644276,
+      38.74784065759329
+     ],
+     [
+      16.34424275660204,
+      38.74760221444627
+     ],
+     [
+      16.34564460844193,
+      38.7470745770357
+     ],
+     [
+      16.34698928485829,
+      38.74584593822766
+     ],
+     [
+      16.3525265538647,
+      38.73538613528352
+     ],
+     [
+      16.35744144376734,
+      38.73472073213392
+     ],
+     [
+      16.36368247256814,
+      38.73045173813616
+     ],
+     [
+      16.37000042635736,
+      38.72532323084768
+     ],
+     [
+      16.37327539634366,
+      38.72345637822254
+     ],
+     [
+      16.37594501959124,
+      38.72061227412223
+     ],
+     [
+      16.37238557456754,
+      38.72036351414057
+     ],
+     [
+      16.37434851174276,
+      38.7166118756646
+     ],
+     [
+      16.37632800442309,
+      38.71319018316368
+     ],
+     [
+      16.38015913976808,
+      38.7129046567506
+     ],
+     [
+      16.38271965879998,
+      38.71066126555706
+     ],
+     [
+      16.38793965820954,
+      38.70853631077993
+     ],
+     [
+      16.39168333794372,
+      38.7086506577466
+     ],
+     [
+      16.39337933827707,
+      38.70757517042758
+     ],
+     [
+      16.39971717134495,
+      38.70725525808488
+     ],
+     [
+      16.40365148878085,
+      38.70717839238301
+     ],
+     [
+      16.41850553450478,
+      38.6918336346197
+     ],
+     [
+      16.41254670813359,
+      38.6807925907802
+     ],
+     [
+      16.41208336793348,
+      38.67639922757335
+     ],
+     [
+      16.4128249072411,
+      38.67481117582685
+     ],
+     [
+      16.41443070656513,
+      38.6737170571217
+     ],
+     [
+      16.41729190057715,
+      38.67285326680677
+     ],
+     [
+      16.42524433866377,
+      38.67443302695837
+     ],
+     [
+      16.42805719245886,
+      38.67284710973916
+     ],
+     [
+      16.43729454078407,
+      38.66820791019447
+     ],
+     [
+      16.44501388427587,
+      38.66608620683118
+     ],
+     [
+      16.45706955523661,
+      38.66878172555074
+     ],
+     [
+      16.46464244317438,
+      38.67457853179859
+     ],
+     [
+      16.47194962392345,
+      38.67496764397735
+     ],
+     [
+      16.48011279744278,
+      38.67749197615412
+     ],
+     [
+      16.48714071645616,
+      38.67725732882908
+     ],
+     [
+      16.49287866137767,
+      38.67751319940001
+     ],
+     [
+      16.49937499321675,
+      38.67776352227839
+     ],
+     [
+      16.5040821405429,
+      38.67791336520693
+     ],
+     [
+      16.5106647683907,
+      38.67791812022822
+     ],
+     [
+      16.51473141111353,
+      38.67730396616354
+     ],
+     [
+      16.5169277086831,
+      38.67803499509657
+     ],
+     [
+      16.51777118925517,
+      38.67937625372331
+     ],
+     [
+      16.51841449525368,
+      38.68047544398257
+     ],
+     [
+      16.52018722211217,
+      38.68036805017071
+     ],
+     [
+      16.52416952592184,
+      38.68044591685251
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 1,
+    "name": "Å1",
+    "type": "Å",
+    "dir": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.21550197820014,
+     38.77945295518008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 2,
+    "name": "K-øv1",
+    "type": "K",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.22077542822833,
+     38.77877907173556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 3,
+    "name": "T1",
+    "type": "T",
+    "dir": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.22189985535904,
+     38.77861586441554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 4,
+    "name": "T2",
+    "type": "T",
+    "dir": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.22279501435415,
+     38.77664149943492
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 5,
+    "name": "k-sn 2",
+    "type": "K",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.22312206445753,
+     38.77529962470781
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 6,
+    "name": "p1 sn",
+    "type": "P",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.22348219358093,
+     38.77405776568144
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 7,
+    "name": "T3 sn",
+    "type": "T",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.2241476180683,
+     38.77341921783538
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 8,
+    "name": "T4 sn",
+    "type": "T",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.2252806481925,
+     38.77150904228738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 9,
+    "name": "T5 sn",
+    "type": "T",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.22728699766445,
+     38.7696429119236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 10,
+    "name": "T 6 sn",
+    "type": "T",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.22832705996541,
+     38.7680525392421
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 11,
+    "name": "T7 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.23049861101872,
+     38.76718217093652
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 12,
+    "name": "T8 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.23186727861284,
+     38.76727646971805
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 13,
+    "name": "T9 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.23282938492604,
+     38.76723930229871
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 14,
+    "name": "t10 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.23374217407403,
+     38.76674314887666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 15,
+    "name": "t11 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.235429846151,
+     38.76697925886878
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 16,
+    "name": "t12 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.23646713708226,
+     38.76657795776487
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 17,
+    "name": "T13 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.24033692936978,
+     38.76633597947553
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 18,
+    "name": "T 14 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.24329731242877,
+     38.76515959949839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 19,
+    "name": "T15 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.24662327726458,
+     38.76560830908242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 20,
+    "name": "T16 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.25115284193787,
+     38.76565851300199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 21,
+    "name": "K3 øv",
+    "type": "K",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.25311105520495,
+     38.7656366522938
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 22,
+    "name": "P2  sn",
+    "type": "P",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.25343532539497,
+     38.76547552727101
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 23,
+    "name": "K4 øv",
+    "type": "K",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.25448696628762,
+     38.7654486931808
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 24,
+    "name": "t 17 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.25587369058018,
+     38.76482132718623
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 25,
+    "name": "f1 skrent mot t 17  front mot sø bratt",
+    "type": "F",
+    "dir": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.2571635893954,
+     38.76473888933225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 26,
+    "name": "Å 2  åpent mellom f1 og å2 mot sør vest",
+    "type": "Å",
+    "dir": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.2591950208871,
+     38.76333145432252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 27,
+    "name": "K 5 øv",
+    "type": "K",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.26024467504695,
+     38.76283376792971
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 28,
+    "name": "T18 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.26178714024748,
+     38.76216175083554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 29,
+    "name": "Stedsmarkt 19 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.26485735619232,
+     38.76144463517565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 30,
+    "name": "t20 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.26703271171375,
+     38.76197140110921
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 31,
+    "name": "K5 øv",
+    "type": "K",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.26876995566735,
+     38.76308987828748
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 32,
+    "name": "T 21 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27106302023913,
+     38.76272275063128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 33,
+    "name": "T 22 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27374777851918,
+     38.76193792558141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 34,
+    "name": "T 23 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.2746241128298,
+     38.7626326278471
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 35,
+    "name": "t 25 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27582008436868,
+     38.76187666422636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 36,
+    "name": "t 26 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27667509235265,
+     38.76099946762349
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 37,
+    "name": "k 6 sn bratt ned fra 2 26",
+    "type": "K",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27693830769883,
+     38.7602556157985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 38,
+    "name": "p3 sn smalt",
+    "type": "P",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.2771690557923,
+     38.75982708576698
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 39,
+    "name": "k7 sn bratt",
+    "type": "K",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.2774567270506,
+     38.75909961370571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 40,
+    "name": "t27 øv  årsrygg åpen sv men stnger mot sørøst",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27822896707573,
+     38.75853435861803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 41,
+    "name": "F2 bratt ned fra t 27 stenger mot sør",
+    "type": "F",
+    "dir": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27890251210871,
+     38.75782845988524
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 42,
+    "name": "k 8 sn op fra f2",
+    "type": "K",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27922271920891,
+     38.75662321598892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 43,
+    "name": "p 4 smalt øst vst pass sør vest mot nord øst",
+    "type": "P",
+    "dir": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.27924903514098,
+     38.75679584415952
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 44,
+    "name": "t 28 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.28065323784358,
+     38.75573131053272
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 45,
+    "name": "t29 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.28354782633897,
+     38.75646959399895
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 46,
+    "name": "t 30 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.28620551827915,
+     38.75815070687408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 47,
+    "name": "t31 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.28717883034488,
+     38.75708279630373
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 48,
+    "name": "t32 sn følger ryggen ut mot sør",
+    "type": "T",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.28586855510577,
+     38.75093771468107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 49,
+    "name": "t 33 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.28837643856631,
+     38.74843659842396
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 50,
+    "name": "K 9 øv stup ned mot elve dal skar",
+    "type": "K",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.28897746985981,
+     38.74817581386386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 51,
+    "name": "P 5 sn smalt elve pass",
+    "type": "P",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.28949639982015,
+     38.74816236707408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 52,
+    "name": "K10 sn",
+    "type": "K",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.29063132307564,
+     38.74882566218998
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 53,
+    "name": "T 34 sn",
+    "type": "T",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.29084817487344,
+     38.75063245284547
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 54,
+    "name": "t 34b øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.29377206459542,
+     38.74981590616399
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 55,
+    "name": "t35 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.29599402177643,
+     38.75096469253546
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 56,
+    "name": "t 36 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.29906233459443,
+     38.75082805638223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 57,
+    "name": "T37 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.30299253090666,
+     38.75107955908611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 58,
+    "name": "t 38 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.30693643927018,
+     38.75127331432745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 59,
+    "name": "t 39 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.31012316370281,
+     38.75158023077978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 60,
+    "name": "t40 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.31227228165167,
+     38.75033192580835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 61,
+    "name": "t 41 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.31548776579085,
+     38.75071201317287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 62,
+    "name": "t 42 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.31785616148697,
+     38.74902485275395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 63,
+    "name": "t 43 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.32140798554502,
+     38.74815116114783
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 64,
+    "name": "t 44 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.32787296089224,
+     38.74735578697187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 65,
+    "name": "t 45 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.33261067011647,
+     38.74593636678804
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 66,
+    "name": "t4b5 øv -O",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.33433713050846,
+     38.74583099784987
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 67,
+    "name": "k10 b øv -O",
+    "type": "K",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.33558574735658,
+     38.74612304090454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 68,
+    "name": "T46 øv  -O",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.33440642206172,
+     38.74885383071947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 69,
+    "name": "T47 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.33998907644276,
+     38.74784065759329
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 70,
+    "name": "t48 øv bratt åsrygg som løper øv med høydbåde foran og bak",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.34424275660204,
+     38.74760221444627
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 71,
+    "name": "t49 øv fjelltopp",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.34564460844193,
+     38.7470745770357
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 72,
+    "name": "t 50 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.34698928485829,
+     38.74584593822766
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 73,
+    "name": "t51 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.3525265538647,
+     38.73538613528352
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 74,
+    "name": "t52 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.35744144376734,
+     38.73472073213392
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 75,
+    "name": "t 53 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.36368247256814,
+     38.73045173813616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 76,
+    "name": "t 54 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.37000042635736,
+     38.72532323084768
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 77,
+    "name": "t 55 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.37327539634366,
+     38.72345637822254
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 78,
+    "name": "t 55 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.37594501959124,
+     38.72061227412223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 79,
+    "name": "t 56 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.37238557456754,
+     38.72036351414057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 80,
+    "name": "t57 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.37434851174276,
+     38.7166118756646
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 81,
+    "name": "T58 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.37632800442309,
+     38.71319018316368
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 82,
+    "name": "t 59 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.38015913976808,
+     38.7129046567506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 83,
+    "name": "r 1 øv",
+    "type": "R",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.38271965879998,
+     38.71066126555706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 84,
+    "name": "R 2 øv",
+    "type": "R",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.38793965820954,
+     38.70853631077993
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 85,
+    "name": "R3 øv",
+    "type": "R",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.39168333794372,
+     38.7086506577466
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 86,
+    "name": "r4  øv",
+    "type": "R",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.39337933827707,
+     38.70757517042758
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 87,
+    "name": "R5 øv",
+    "type": "R",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.39971717134495,
+     38.70725525808488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 88,
+    "name": "R6 øv",
+    "type": "R",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.40365148878085,
+     38.70717839238301
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 89,
+    "name": "Å3 øv",
+    "type": "Å",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.41850553450478,
+     38.6918336346197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 90,
+    "name": "T60 sn",
+    "type": "T",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.41254670813359,
+     38.6807925907802
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 91,
+    "name": "T61 sn",
+    "type": "T",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.41208336793348,
+     38.67639922757335
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 92,
+    "name": "P6 øv",
+    "type": "P",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.4128249072411,
+     38.67481117582685
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 93,
+    "name": "T62 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.41443070656513,
+     38.6737170571217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 94,
+    "name": "T 63 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.41729190057715,
+     38.67285326680677
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 95,
+    "name": "T 64 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.42524433866377,
+     38.67443302695837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 96,
+    "name": "T 65 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.42805719245886,
+     38.67284710973916
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 97,
+    "name": "T66 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.43729454078407,
+     38.66820791019447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 98,
+    "name": "T67 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.44501388427587,
+     38.66608620683118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 99,
+    "name": "T68 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.45706955523661,
+     38.66878172555074
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 100,
+    "name": "T69 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.46464244317438,
+     38.67457853179859
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 101,
+    "name": "t 70 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.47194962392345,
+     38.67496764397735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 102,
+    "name": "t 71 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.48011279744278,
+     38.67749197615412
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 103,
+    "name": "T 73 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.48714071645616,
+     38.67725732882908
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 104,
+    "name": "T74 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.49287866137767,
+     38.67751319940001
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 105,
+    "name": "T75 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.49937499321675,
+     38.67776352227839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 106,
+    "name": "T76 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.5040821405429,
+     38.67791336520693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 107,
+    "name": "T77 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.5106647683907,
+     38.67791812022822
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 108,
+    "name": "T78 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.51473141111353,
+     38.67730396616354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 109,
+    "name": "t79 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.5169277086831,
+     38.67803499509657
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 110,
+    "name": "P7 sn",
+    "type": "P",
+    "dir": "sn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.51777118925517,
+     38.67937625372331
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 111,
+    "name": "t80 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.51841449525368,
+     38.68047544398257
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 112,
+    "name": "t81 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.52018722211217,
+     38.68036805017071
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "order": 113,
+    "name": "t81 øv",
+    "type": "T",
+    "dir": "øv"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.52416952592184,
+     38.68044591685251
+    ]
+   }
+  }
+ ]
+}

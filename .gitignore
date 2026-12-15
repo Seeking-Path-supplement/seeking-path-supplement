@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+crassus/data/raw/
+crassus/data/derived/
+crassus/data/*.tif
+svolder/dgm/
+svolder/dgm_moenchgut/
+svolder/nodem/
+svolder/ssr/
+svolder/sources/

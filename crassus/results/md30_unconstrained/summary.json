@@ -1,0 +1,52 @@
+{
+ "params": {
+  "scale": "regional",
+  "resolution_m": 50.0,
+  "scenario": "moderate",
+  "logistic_weight": 1.0,
+  "a_impassable": 6.0,
+  "connectivity": 8,
+  "season": "winter",
+  "shaping_weight": 0.0,
+  "cost_model": "mandays",
+  "hold_days": 30,
+  "a_weights": {
+   "slope": 0.3,
+   "ruggedness": 0.15,
+   "incision": 0.25,
+   "channel": 0.2,
+   "wetland": 0.1
+  },
+  "l_weights": {
+   "water_north": 0.3,
+   "lateral_mobility": 0.25,
+   "observation": 0.2,
+   "reserve_ground": 0.15,
+   "supply_access": 0.1
+  },
+  "a_free": 1.5,
+  "a_scale": 10.0,
+  "b_garrison": 0.12
+ },
+ "result": {
+  "L1_km": 31.02511409666333,
+  "L1_raw_km": 33.342135623730954,
+  "L2_km": 6.851308318572466,
+  "L2_hard_km": 6.013630946625842,
+  "L3_km": 31.02511409666333,
+  "cost": 84611.26049376544,
+  "n_cells": 585,
+  "mean_sufficiency": 0.775788426399231,
+  "frac_free": 0.31794871794871793,
+  "separates_anchor": true,
+  "runtime_s": 22.0,
+  "west_terminus": [
+   16.21135,
+   38.77492
+  ],
+  "east_terminus": [
+   16.53248,
+   38.70913
+  ]
+ }
+}
